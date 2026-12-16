@@ -6,6 +6,7 @@ const elementos = [
   { tipo: "foto",  archivo: "fotos/octubre6.jpg",   titulo: "Un día especial" },
   { tipo: "foto",  archivo: "fotos/pedro1.jpeg",   titulo: "Paseo de fin de semana" },
   { tipo: "foto",  archivo: "fotos/octubre9.jpeg",   titulo: "Paseo de fin de semana" },
+  { tipo: "foto",  archivo: "fotos/mama2.jpg",   titulo: "Paseo de fin de semana" },
   { tipo: "video", archivo: "video/isaac1.mp4", titulo: "diploma" },
   { tipo: "video", archivo: "video/navidad1.mp4", titulo: "Para recordar" }
 ];
