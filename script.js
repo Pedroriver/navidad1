@@ -8,7 +8,6 @@ const elementos = [
   { tipo: "foto",  archivo: "fotos/octubre9.jpeg",   titulo: "Paseo" },
   { tipo: "foto",  archivo: "fotos/mama2.jpg",   titulo: "Paseo de fin" },
   { tipo: "video", archivo: "video/isaac1.mp4", titulo: "diploma" },
-  { tipo: "video", archivo: "video/lentes1.mp4", titulo: "diploma" },
   { tipo: "video", archivo: "video/navidad1.mp4", titulo: "Para recordar" }
 ];
 
