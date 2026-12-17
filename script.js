@@ -11,6 +11,7 @@ const elementos = [
   { tipo: "foto",  archivo: "fotos/isaac2.jpeg",   titulo: "Posada" },
   { tipo: "video", archivo: "video/isaac1.mp4", titulo: "diploma" },
    { tipo: "video", archivo: "video/isaac3.mp4", titulo: "posada" },
+  { tipo: "video", archivo: "video/isaac7.mp4", titulo: "posada" },
   { tipo: "video", archivo: "video/navidad1.mp4", titulo: "Para recordar" }
 ];
 
