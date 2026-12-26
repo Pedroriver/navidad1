@@ -10,11 +10,11 @@ const elementos = [
   { tipo: "foto",  archivo: "fotos/isaac5.jpeg",    titulo: "Posada" },
   { tipo: "foto",  archivo: "fotos/isaac2.jpeg",    titulo: "Posada" },
   { tipo: "foto",  archivo: "fotos/pap1.jpeg",      titulo: "iglesia" },
-  { tipo: "video", archivo: "videos/isaac1.mp4",    titulo: "diploma" },
-  { tipo: "video", archivo: "videos/isaac3.mp4",    titulo: "posada" },
-  { tipo: "video", archivo: "videos/isaac7.mp4",    titulo: "posada" },
-  { tipo: "video", archivo: "videos/lentes2.mp4",   titulo: "lentes" },
-  { tipo: "video", archivo: "videos/navidad1.mp4",  titulo: "Para recordar" }
+  { tipo: "video", archivo: "video/isaac1.mp4",    titulo: "diploma" },
+  { tipo: "video", archivo: "video/isaac3.mp4",    titulo: "posada" },
+  { tipo: "video", archivo: "video/isaac7.mp4",    titulo: "posada" },
+  { tipo: "video", archivo: "video/lentes2.mp4",   titulo: "lentes" },
+  { tipo: "video", archivo: "video/navidad1.mp4",  titulo: "Para recordar" }
 ];
 
 // ====== Título que cambia de color letra por letra ======
