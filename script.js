@@ -16,8 +16,7 @@ const elementos = [
   { tipo: "video", archivo: "video/isaac7.mp4", titulo: "posada" },
   { tipo: "video", archivo: "video/lentes2.mp4", titulo: "lentes" },
   { tipo: "video", archivo: "video/navidad1.mp4", titulo: "Para recordar" }
-  
-];
+  ];
 
 // ====== Título que cambia de color letra por letra ======
 const colores = ["#ff5252", "#ffb142", "#fffa65", "#32ff7e", "#18dcff", "#7d9bff", "#ff79d1"];
